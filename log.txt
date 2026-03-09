@@ -1,0 +1,27 @@
+1772977614955:GET :/api/users1772977626986:GET :/api/users/11772977640529:GET :/api/users/21772977663640:GET :/api/users/21772977673004:GET :/api/users/2
+1772977676739:GET :/api/users/2
+1772977774852:POST :/api/users
+1772977802549:DELETE :/api/users/1002
+1772977818518:GET :/api/users/1001
+1772977878109:PATCH :/api/users/1001
+1772978004094:::1 : GET :/api/users/1001
+1772978012607:::1 : GET :/api/users/1001
+1772981012068:::1 : GET :/api/users
+1772981507350:::1 : GET :/api/users
+1772981691803:::1 : GET :/api/users
+1772981770412:::1 : GET :/api/users
+1772982074370:::1 : GET :/api/users
+1772982882670:::1 : GET :/api/users
+1772991535529:::1 : POST :/api/users
+1772994463115:::1 : GET :/api/users
+1772994469697:::1 : GET :/api/userss
+1772994594760:::1 : GET :/api/users/1
+1772994607943:::1 : GET :/api/users/1008
+1772994646736:::1 : GET :/api/users/1001
+1772994653953:::1 : GET :/api/users/1002
+1772994659927:::1 : GET :/api/users/1003
+1772994665418:::1 : GET :/api/users/1004
+1772994749854:::1 : GET :/api/users/1004
+1772994883686:::1 : GET :/api/users/1004
+1772994894083:::1 : GET :/api/users/1003
+1772994983698:::1 : DELETE :/api/users/1003

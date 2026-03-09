@@ -1,0 +1,47 @@
+
+REST API :- JSON 
+GET /user - list all user
+
+GET /user/1 get user with id 1
+GET /user/2 get user with id 2
+
+POST /user :- Create new user
+
+
+PATCH /user/1 => update or edit user with id 1
+
+DELETE /users/1 delete user with its id
+
+Middleware :- 
+Execute any code. 
+Make change to the request and the response objects
+End the request or response 
+call the next middleware function in the stack
+
+
+status code 404 not found
+
+101-199 informational response
+200-299 success res :- 202 create
+201 create {post} when user is created
+202 accepted 
+300-399 redirect
+
+400-499 client error
+401 unathorized
+402 payment require
+403 forbidden authorized but dont have  permition to access anything
+404 not found error 
+
+500-599 server error 
+500 internal server error
+
+
+mongo ds No-SQL document Based Database 
+strong suppport for Aggregation Pipes
+works on BSON format
+best for node Application 
+
+collection - "users"
+document-1 document-2
+

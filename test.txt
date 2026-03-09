@@ -1,0 +1,4 @@
+Schema - Define the structure
+
+schema - Model
+using model we do crud
